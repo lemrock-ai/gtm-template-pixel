@@ -1,3 +1,6 @@
 homepage: "https://www.lemrock.com"
 documentation: "https://docs.lemrock.com/en/conversion-tracking/gtm/setup"
-versions: []
+versions:
+  - sha: 1b4d00387c1459db9b457b27402e6d8460aec53d
+    changeNotes: |-
+      Initial release.
