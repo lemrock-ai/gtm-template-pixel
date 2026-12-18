@@ -83,7 +83,7 @@ ___TEMPLATE_PARAMETERS___
         "checkboxText": "Send a measurement event when this tag fires",
         "simpleValueType": true,
         "defaultValue": true,
-        "help": "Clear this for a tag that only loads the pixel. Add one such tag on an All Pages trigger: the pixel stores the visitor's click token when it loads, and a landing page usually reports no event."
+        "help": "Clear this for a tag that only loads the pixel. Add one such tag on an All Pages trigger: the pixel stores the visitor's click token when it loads and, for a visitor who holds one, reports the page load itself, so a landing page needs no event tag."
       }
     ]
   },
