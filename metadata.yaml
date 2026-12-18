@@ -1,6 +1,9 @@
 homepage: "https://www.lemrock.com"
 documentation: "https://docs.lemrock.com/en/conversion-tracking/gtm/setup"
 versions:
+  - sha: 3685354f9562e4a980251672d891f3a62e9a9c16
+    changeNotes: |-
+      The pixel now reports each page load by itself for visitors who arrived from a Lemrock ad. No change is needed to your tags.
   - sha: 1b4d00387c1459db9b457b27402e6d8460aec53d
     changeNotes: |-
       Initial release.
